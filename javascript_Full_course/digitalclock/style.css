@@ -1,0 +1,20 @@
+#clock-container{
+    text-align: center;
+    font-family: monospace;
+    font-size: 1.9cm;
+    font-weight: bold;
+    margin-top: 20%;
+    color: azure;
+}
+body{
+    background-image: url(Hardwork.jpg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+
+}
+#clock{
+    backdrop-filter: blur(5px);
+    display: inline-block;
+}

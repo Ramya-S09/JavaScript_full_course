@@ -1,0 +1,32 @@
+form{
+    background-color: rgb(242, 242, 242);
+    display: inline-block;
+     text-align: center;
+     padding: 25px;
+     margin-left: 35%;
+     margin-top: 10%;
+     box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.3);
+     font-family: 'Courier New', Courier, monospace;
+}
+#btn{
+    background-color: brown;
+    text-align: center;
+    width: 60px;
+    height: 30px;
+    margin-top: 3%;
+    border-radius: 3px;
+}
+#input{
+    height: 50px;
+    border-radius: 5px;
+    margin-bottom: 3px;
+    text-align: center;
+    font-size: 0.8cm;
+}
+label{
+    font-weight: bold;
+    margin-top: 3%;
+}
+#output{
+    margin-top: 3px;
+}
